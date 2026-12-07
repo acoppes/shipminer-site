@@ -23,8 +23,12 @@ list_title: Home
 
 Ship Miner is an action roguelike about mining asteroids. It can be played single or local co-op for up to 4 players. It has a relaxing atmosphere with a unique retro art style that encourages imagination. It is inspired by games like [Dome Keeper](https://store.steampowered.com/app/1637320/Dome_Keeper/) and [Kingdom: Classic](https://store.steampowered.com/app/368230/Kingdom_Classic/).
 
+<div align="center">
+<iframe src="https://store.steampowered.com/widget/3113690/?utm_source=homepage&utm_campaign=earlyaccess" frameborder="0" width="646" height="190"></iframe>
+</div>
+
 <div class="post-image">
-<iframe width="711" height="400" src="https://www.youtube.com/embed/dRrtEEjiSPE?&autoplay=1&vq=hd2160" frameborder="0" allowfullscreen></iframe>
+<iframe width="711" height="400" src="https://www.youtube.com/embed/k-kgFAPiplo?&autoplay=1&vq=hd2160" frameborder="0" allowfullscreen></iframe>
 <span>Early Access Announcement Trailer</span>
 </div>
 
@@ -94,7 +98,7 @@ Ship Miner is a an action miner game, you control a mining ship with your twin s
 You can Wishlist the game on Steam and get notified when the game is Released.
 
 <div align="center">
-<iframe src="https://store.steampowered.com/widget/4028800/?utm_source=homepage&utm_campaign=announcement" frameborder="0" width="646" height="190"></iframe>
+<iframe src="https://store.steampowered.com/widget/3113690/?utm_source=homepage&utm_campaign=earlyaccess" frameborder="0" width="646" height="190"></iframe>
 </div>
 
 <div class="post-image">

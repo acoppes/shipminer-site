@@ -5,6 +5,50 @@ title: Changelog
 
 Release notes history
 
+0.9.5.7
+
+* Fixed: game difficulty was affecting how anomaly do damage to asteroid and unstable terrain blocks damage too.
+* Changed: hud timer uses now bigger font to make it more visible too.
+* Changed: now bomber ship is unlocked first to show different gameplay faster.
+* Changed: exposed bomber recoil configuration.
+
+0.9.5.6
+
+* Fixed: removed mouse auto hide feature, if using kb+mouse mouse should be visible all the time.
+* Changed: increased a bit numbers in game hud to make it more visible, increased also size of ship health bars.
+* Changed: anomalies shouldn't spawn super fast another unit when others destroyed.
+* Changed: ship bomber blast radius upgrade is now a range multiplier per level, like 1 + 0.2 in level 1 and 1 + 0.4 in level 2
+* Changed: ship bomber blast radius starts in 1 terrain block and grow up to 3 terrain blocks in level 5.
+
+0.9.5.5 
+
+* Fixed: anomalies keep attacking dead units.
+* Fixed: try to not show mouse cursor while using gamepad.
+* Fixed: buy multiple stations before ui closes if pressing gamepad submit button fast.
+
+0.9.5.4
+
+* Fixed: some performance improvements, still need more work but it should run a bit faster now on steam deck in huge asteroid.
+
+0.9.5.3
+
+* Fixed: asteroid code window text overlap in some languages.
+* Fixed: anomaly collider big while spanwing if anomaly is leveled up.
+* Fixed: multiship controls in ship selection and some delay after switching ships to not auto select previous by mistake.
+* Fixed: tech ui wasn't updating cost after a recent fix to keep up previous ui selections.
+* Fixed: open ship menu shouldn't turn off all notifications, only the open tech menu one.
+* Changed: slowed down the anomalies auto level up speed and limited to max 2 anomalies spawned in parallel.
+
+0.9.5.2
+
+* Fixed: stargate wasn't opening in chillout mode after traveling
+* Fixed: ship menu now keeps the last selection and doesn't regenerate all the time.
+* Fixed: language selection on launch wasn't reacting to mouse.
+* Fixed: better reaction on stats when doing the uppercase/lowercase but still there is an issue first time selected.
+* Changed: new thrusters sfx for enemy attackers.
+* Changed: debris generate a bit more away from the asteroid.
+* Changed: stargate in chillout mode opens when 20% of the asteroid mined if the timer didn't work for any reason (mainly previous savegame)
+
 0.9.5.1
 
 * Added: asteroids get a bit more resistant when traveling after beating the anomaly.
