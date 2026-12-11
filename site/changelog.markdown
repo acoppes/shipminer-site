@@ -5,6 +5,35 @@ title: Changelog
 
 Release notes history
 
+0.9.6.2
+
+* Performance: enabled graphics jobs in linux (steam deck)
+* Performance: some other internal engine changes.
+* Performance: limited fmod instances when multiple sounds like explosions play together
+
+0.9.6.1
+
+* Fixed: run was losing some values (like selected difficulty) when jumping to next asteroid.
+* Fixed: debris now can't go outside of the world.
+* Fixed: projectiles collide with world limits now.
+
+0.9.6 - Difficulty 
+
+* Changed: now difficulty is selected when starting a new game.
+* Changed: difficulty can be changed during run, selection window is inside options.
+* Changed: removed credits window from options when inside the game.
+* Changed: added again base ship auto repair while idle.
+
+0.9.5.8
+
+* Added: artifact explode in pieces sequence after beating the anomaly.
+* Added: current run stats window in pause menu.
+* Removed: asteroid data window in pause menu.
+* Changed: now override savegame is delayed to hangar to allow the player to test a new ship without losing the savegame.
+* Changed: now hangar is unlocked after played the game for the first time.
+* Changed: more small performance improvements.
+* Added: hidden cheat in ship selection to start a new run with the shuttle (destroy top left terrain block with shuttle). 
+
 0.9.5.7
 
 * Fixed: game difficulty was affecting how anomaly do damage to asteroid and unstable terrain blocks damage too.
@@ -49,7 +78,7 @@ Release notes history
 * Changed: debris generate a bit more away from the asteroid.
 * Changed: stargate in chillout mode opens when 20% of the asteroid mined if the timer didn't work for any reason (mainly previous savegame)
 
-0.9.5.1
+0.9.5.1 - EARLY ACCESS RELEASE
 
 * Added: asteroids get a bit more resistant when traveling after beating the anomaly.
 * Fixed: anomaly notification when loading a savegame with anomalies active.
